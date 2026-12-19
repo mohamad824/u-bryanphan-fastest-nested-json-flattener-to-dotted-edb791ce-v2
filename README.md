@@ -1,0 +1,7 @@
+[![make.fun · u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
+[![rank](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/mohamad824/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce-v2/rank.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
+[![reward](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/mohamad824/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce-v2/reward.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
+
+# Fastest Nested JSON Flattener to Dotted CSV
+
+Flattens a JSON array of nested objects into a dotted-column CSV table in a single walk: columns are collected in a null-prototype map with provisional indexes, sorted once with JavaScript's default string order, then each row's pre-escaped cells are placed through an index permutation and joined with LF line ends, quoting only fields that hold a comma, quote, LF, or CR.
